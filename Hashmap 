@@ -1,0 +1,31 @@
+import java.util.HashMap;
+
+public class Main {
+    public static void main(String[] args) {
+
+        HashMap<Integer, String> students = new HashMap<>();
+
+        // Adding elements
+        students.put(1, "Rahul");
+        students.put(2, "Amit");
+        students.put(3, "Rohit");
+        students.put(4, "Priya");
+
+        // Display HashMap
+        System.out.println("Student Records:");
+        System.out.println(students);
+
+        // Accessing value
+        System.out.println("Student with ID 2: " + students.get(2));
+
+        // Removing element
+        students.remove(4);
+
+        // Checking key
+        System.out.println("Contains ID 3: " + students.containsKey(3));
+
+        // Final HashMap
+        System.out.println("Updated Student Records:");
+        System.out.println(students);
+    }
+}
